@@ -1,35 +1,41 @@
-# Hi there 👋
+<a href="https://capture.wascape.com"><img src="hero.svg" width="100%" alt="splatIV by Wascape: capture life in 4D"></a>
 
-I build tools for capturing the real world in 3D and 4D.
-Right now I'm working on **[splatIV](https://capture.wascape.com)**: turn a few phones into a synced camera rig and capture moving scenes as **4D Gaussian splats**.
+<img src="tags.svg" width="100%" alt="4D Gaussian Splatting, Volumetric Video, Multi-Camera, Frame Sync, AR Room Setup, Android, iPhone and iPad, LiDAR, RAW">
 
-<p align="center"><img src="banner.svg" width="100%" alt="Phones orbiting a 4D Gaussian splat"></p>
+<img src="h-media.svg" width="100%" alt="Trailer and screenshots">
 
-## 🎥 splatIV: multi-phone 4D capture
+<p align="center"><img src="trailer.gif" width="100%" alt="splatIV trailer: a ring of phones films one moment from every side"></p>
 
-- **Any phones, one rig:** Android and iPhone/iPad join the same rig by QR code or find each other on Wi-Fi by themselves
-- **Frame-level sync:** shared network clock plus software genlock, so every camera's frames land on the same beat
-- **Pro camera controls:** manual ISO, shutter, focus and white balance; 4K HEVC, 10-bit HLG, RAW (DNG) photo series
-- **AR room setup:** ARCore / ARKit (with LiDAR) measures the room and shows each camera where to stand
-- **Matched cameras:** every phone is matched to a sheet of white paper, so different makes look alike
-- **Ready for reconstruction:** camera positions, lens data, gyroscope logs and per-frame timestamps saved with every take
-- **Cloud building:** accounts, subscriptions and pay-per-scene reconstruction
+<img src="screens.jpg" width="100%" alt="Screens: film every side, it measures your room, it leads you to each spot, aim by feel, one tap and all phones film">
 
-## 🧰 What I work with
+<img src="h-about.svg" width="100%" alt="About splatIV">
 
-**Mobile:** React Native · Expo · Kotlin (Camera2, ARCore) · Swift (AVFoundation, ARKit, Core Motion)
-**Web & backend:** TypeScript · JavaScript · Python · Cloudflare Pages / Workers / D1
-**3D & vision:** Gaussian splatting · camera calibration · video sync · compression
+**splatIV** turns a handful of ordinary phones into one synchronized camera rig. Put them in a ring around a person, a pet or a dance, tap once, and every phone films the same instant from its own side. Those takes become a **4D Gaussian splat**: a moving 3D scene you can walk around after it happened.
 
-## 🔭 Currently
+No studio, no cables, no rig rental. The app measures the room, shows each person where their camera goes, lines up the clocks to the frame, and makes every phone see color the same way. Alone, one phone walks around a still object for a 3D scan.
 
-- Testing mixed iPhone and Android rigs
-- Building in-app purchases for iOS
-- Working on 4DGS compression and a lightweight web player
+<img src="h-features.svg" width="100%" alt="Features">
 
-## 🧊 The rig in 3D
+<p>
+<img src="f-phones.svg" width="49.5%" alt="Use the phones you have"> <img src="f-sync.svg" width="49.5%" alt="Frame-perfect sync">
+<img src="f-room.svg" width="49.5%" alt="It measures your room"> <img src="f-camera.svg" width="49.5%" alt="A real camera">
+<img src="f-color.svg" width="49.5%" alt="Every phone, one look"> <img src="f-3d.svg" width="49.5%" alt="Ready for reconstruction">
+</p>
 
-Eight phones on stands around a subject, two rings high: the layout splatIV plans and measures in the room. Drag to turn it.
+<img src="h-wascape.svg" width="100%" alt="About Wascape">
+
+**Wascape** builds the whole path from a moment to a 4D scene anyone can open: capture apps for phones and DSLRs, clock sync, cloud reconstruction, a compression codec for 4D Gaussian splats, and a lightweight player for the web.
+
+<img src="ecosystem.svg" width="100%" alt="Capture, sync, build, compress, play">
+
+<img src="h-specs.svg" width="100%" alt="System requirements">
+
+<img src="specs.svg" width="100%" alt="Minimum: Android 10 or iOS 15.1, 1080p30, 4 phones for 4D, Wi-Fi. Recommended: manual camera control, 4K60 10-bit, 6 to 12 phones, ARCore or LiDAR">
+
+<img src="h-3d.svg" width="100%" alt="The rig in 3D">
+
+<details>
+<summary><b>Open the interactive 3D rig</b>: eight phones on stands, two heights, all facing the subject</summary>
 
 ```stl
 solid rig
@@ -1716,6 +1722,6 @@ endfacet
 endsolid rig
 ```
 
-## 📫 Find me
+</details>
 
-[splatIV website](https://capture.wascape.com)
+<a href="https://capture.wascape.com"><img src="footer.svg" width="100%" alt="splatIV, powered by Wascape. capture.wascape.com"></a>
